@@ -144,8 +144,8 @@ window.PROJECTS = {
     },
     client: 'Caja Los Andes',
     role: {
-      es: 'Product Designer',
-      en: 'Product Designer'
+      es: 'Senior UI Designer / Design System Specialist',
+      en: 'Senior UI Designer / Design System Specialist'
     },
     focus: {
       es: 'Sistema de Diseño · Componentes',
