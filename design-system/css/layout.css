@@ -244,6 +244,7 @@ section {
   .pj-metrics-grid {
     grid-template-columns: 1fr 1fr;
   }
+  .pj-metrics-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* ----- ≤ 480px · móvil pequeño ----- */

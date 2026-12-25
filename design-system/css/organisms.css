@@ -809,6 +809,10 @@
   grid-template-columns: repeat(4, 1fr);
   gap: var(--space-4);
 }
+/* Tres tarjetas ocupan todo el ancho en escritorio */
+@media (min-width: 769px) {
+  .pj-metrics-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
+}
 .pj-metric-card {
   background: rgba(255,255,255,0.07);
   border: 1px solid rgba(255,255,255,0.12);

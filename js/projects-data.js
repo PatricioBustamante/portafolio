@@ -366,8 +366,8 @@ window.PROJECTS = {
       en: ['Insurtech', 'Mobile', 'UX Research']
     },
     summary: {
-      es: 'Optimización del flujo de enrolamiento en Betterfly, reduciendo el abandono de 65% a 10% y el tiempo de completado de 12 a 5 minutos mediante simplificación del proceso y mejora en la comunicación del producto.',
-      en: 'Optimization of Betterfly’s enrollment flow, cutting drop-off from 65% to 10% and completion time from 12 to 5 minutes by simplifying the process and improving how the product is communicated.'
+      es: 'Optimización del flujo de enrolamiento en Betterfly, aumentando la finalización de 35% a 78% y reduciendo el tiempo de completado de 12 a 5 minutos mediante simplificación del proceso y mejora en la comunicación del producto.',
+      en: 'Optimization of Betterfly’s enrollment flow, raising completion from 35% to 78% and cutting completion time from 12 to 5 minutes by simplifying the process and improving how the product is communicated.'
     },
 
     context: {
@@ -403,14 +403,7 @@ window.PROJECTS = {
         value: '+43pp',
         before: '35%',
         after:  '78%',
-        change: '+43%'
-      },
-      {
-        label: { es: 'Abandono del flujo', en: 'Flow drop-off' },
-        value: '−55pp',
-        before: '65%',
-        after:  '10%',
-        change: '−85%'
+        change: '+43pp'
       },
       {
         label: { es: 'Tiempo de enrolamiento', en: 'Enrollment time' },
@@ -424,7 +417,7 @@ window.PROJECTS = {
         value: '+40pp',
         before: '45%',
         after:  '85%',
-        change: '+40%'
+        change: '+40pp'
       }
     ]
   },
