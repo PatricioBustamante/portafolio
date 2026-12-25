@@ -232,7 +232,7 @@ window.PROJECTS = {
     },
     recentProject: true, visibleProject: true,
     company: 'Nacional Monte de Piedad', initial: 'NM',
-    year: '2021',
+    year: '2022 — 2024',
     title: {
       es: 'Sitio Web Privado',
       en: 'Private Web Platform'

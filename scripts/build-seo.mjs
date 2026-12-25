@@ -140,7 +140,7 @@ for (const [slug, p] of visible) {
       {
         '@type': 'CreativeWork', '@id': url + '#work', url,
         name: es(p.heroTitle) || es(p.title), headline: es(p.title), description: desc,
-        image, dateCreated: p.year, inLanguage: 'es',
+        image, dateCreated: p.year.slice(0, 4), inLanguage: 'es',
         keywords: (es(p.tags) || []).join(', '), genre: es(p.category),
         author: { '@id': PERSON_ID }, creator: { '@type': 'Person', '@id': PERSON_ID, name: 'Patricio Bustamante' },
         ...(p.client ? { sourceOrganization: { '@type': 'Organization', name: p.client } } : {}),
