@@ -57,13 +57,13 @@ window.PROJECTS = {
       en: ['Fintech', 'Backoffice', 'Product Design']
     },
     summary: {
-      es: 'Diseño de Nesto, producto interno de Betterfly que permite a colaboradores gestionar anticipos salariales. Incluye las reglas del servicio, el flujo de solicitud del trabajador y el backoffice para que el empleador gestione transferencias e historial.',
-      en: 'Design of Nesto, an internal Betterfly product that lets employees manage salary advances. It covers the service rules, the employee request flow and the backoffice where employers handle transfers and history.'
+      es: 'Diseño de Nesto, producto adquirido por Betterfly que permite a colaboradores gestionar anticipos salariales. Incluye las reglas del servicio, el flujo de solicitud del trabajador y el backoffice para que el empleador gestione transferencias e historial.',
+      en: 'Design of Nesto, a product acquired by Betterfly that lets employees manage salary advances. It covers the service rules, the employee request flow and the backoffice where employers handle transfers and history.'
     },
 
     context: {
-      es: 'Nesto es un producto interno de Betterfly que facilita a los empleados la posibilidad de gestionar anticipos salariales para sus usuarios. Estos anticipos serán posteriormente cargados a los empleadores. De esta manera, el servicio permite a los usuarios acceder a estos recursos en caso de emergencias o necesidades imprevistas.',
-      en: 'Nesto is an internal Betterfly product that lets employees manage salary advances. Those advances are later charged back to the employer. In this way, the service gives users access to funds in case of emergencies or unexpected needs.'
+      es: 'Nesto es un producto adquirido por Betterfly que facilita a los empleados la posibilidad de gestionar anticipos salariales para sus usuarios. Estos anticipos serán posteriormente cargados a los empleadores. De esta manera, el servicio permite a los usuarios acceder a estos recursos en caso de emergencias o necesidades imprevistas.',
+      en: 'Nesto is a product acquired by Betterfly that lets employees manage salary advances. Those advances are later charged back to the employer. In this way, the service gives users access to funds in case of emergencies or unexpected needs.'
     },
 
     challenge: {
