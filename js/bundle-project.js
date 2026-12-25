@@ -195,6 +195,7 @@ window.PB_DICT = {
     'pj.imagesAria': 'Imágenes del proyecto',
     'pj.impactLabel': '04 — Impacto',
     'pj.impactTitle': 'Impacto <em>medible</em>',
+    'pj.contactLabel': '05 — Hablemos',
     'pj.nextLabel': 'Siguiente proyecto',
     'pj.backToProjects': 'Volver a proyectos',
     'pj.before': 'Antes',
@@ -389,6 +390,7 @@ window.PB_DICT = {
     'pj.imagesAria': 'Project images',
     'pj.impactLabel': '04 — Impact',
     'pj.impactTitle': 'Measurable <em>impact</em>',
+    'pj.contactLabel': '05 — Let’s talk',
     'pj.nextLabel': 'Next project',
     'pj.backToProjects': 'Back to projects',
     'pj.before': 'Before',
@@ -799,12 +801,16 @@ if (!customElements.get('project-card')) {
     });
   };
 
+  // Número del caso: su posición entre los proyectos visibles, igual que en la lista.
+  const visibleSlugs = Object.keys(data).filter(s => data[s].visibleProject);
+  const num = String(visibleSlugs.indexOf(slug) + 1).padStart(2, '0');
+
   // Pinta todos los textos del proyecto en el idioma actual; se vuelve a ejecutar al cambiar de idioma.
   function render() {
     const title = L(p.title);
 
     // ── Texto plano ──────────────────────────────
-    set('num',        p.num);
+    set('num',        num);
     set('category',   L(p.category));
     set('title',      title);
     set('hero-title', L(p.heroTitle) || title);
@@ -870,6 +876,12 @@ if (!customElements.get('project-card')) {
       analysisEl.innerHTML = html;
     }
 
+    // ── Textos alternativos de portada y galería ──
+    document.querySelectorAll('[data-pj-alt]').forEach(img => {
+      const key = img.dataset.pjAlt;
+      img.alt = L(key === 'cover' ? p.coverAlt : p.images[key].alt) || title;
+    });
+
     // ── Company badge ────────────────────────────
     set('company',         p.company || '');
     set('company-initial', p.initial || (p.company ? p.company[0] : ''));
@@ -912,7 +924,7 @@ if (!customElements.get('project-card')) {
     if (p.coverImage) {
       const img = document.createElement('img');
       img.src = p.coverImage;
-      img.alt = L(p.title);
+      img.dataset.pjAlt = 'cover';
       img.loading = 'lazy';
       cover.prepend(img);
       cover.classList.add('has-img');
@@ -927,8 +939,8 @@ if (!customElements.get('project-card')) {
   if (imagesHost) {
     const items = [];
     if (Array.isArray(p.images) && p.images.length > 0) {
-      items.push(...p.images.map(src =>
-        `<div class="pj-image-item"><img src="${esc(src)}" alt="" loading="lazy"></div>`
+      items.push(...p.images.map((image, i) =>
+        `<div class="pj-image-item"><img src="${esc(image.src)}" data-pj-alt="${i}" loading="lazy"></div>`
       ));
     }
     if (Array.isArray(p.embeds) && p.embeds.length > 0) {
@@ -983,24 +995,15 @@ function finishLoader() {
   if (!loader) return;
   loader.classList.add('done');
   loader.setAttribute('aria-hidden', 'true');
-  setTimeout(() => { loader.style.display = 'none'; }, reduceMotion.matches ? 0 : 1200);
+  setTimeout(() => { loader.style.display = 'none'; }, reduceMotion.matches ? 0 : 800);
 }
 
-if (reduceMotion.matches) {
-  if (loaderBar) loaderBar.style.width = '100%';
+if (loaderBar) loaderBar.style.width = '100%';
+if (reduceMotion.matches || !document.fonts) {
   finishLoader();
 } else {
-  let progress = 0;
-  // Avanza la barra de carga a saltos aleatorios hasta 100% y luego cierra el loader.
-  const loaderInterval = setInterval(() => {
-    progress += Math.random() * 12 + 3;
-    if (progress >= 100) {
-      progress = 100;
-      clearInterval(loaderInterval);
-      setTimeout(finishLoader, 300);
-    }
-    if (loaderBar) loaderBar.style.width = progress + '%';
-  }, 80);
+  // Se retira cuando las fuentes están listas; nunca espera más de 800 ms.
+  Promise.race([document.fonts.ready, new Promise(done => setTimeout(done, 800))]).then(finishLoader);
 }
 
 // ===== Custom Cursor =====

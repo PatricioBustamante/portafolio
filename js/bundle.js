@@ -195,6 +195,7 @@ window.PB_DICT = {
     'pj.imagesAria': 'Imágenes del proyecto',
     'pj.impactLabel': '04 — Impacto',
     'pj.impactTitle': 'Impacto <em>medible</em>',
+    'pj.contactLabel': '05 — Hablemos',
     'pj.nextLabel': 'Siguiente proyecto',
     'pj.backToProjects': 'Volver a proyectos',
     'pj.before': 'Antes',
@@ -389,6 +390,7 @@ window.PB_DICT = {
     'pj.imagesAria': 'Project images',
     'pj.impactLabel': '04 — Impact',
     'pj.impactTitle': 'Measurable <em>impact</em>',
+    'pj.contactLabel': '05 — Let’s talk',
     'pj.nextLabel': 'Next project',
     'pj.backToProjects': 'Back to projects',
     'pj.before': 'Before',
@@ -794,24 +796,15 @@ function finishLoader() {
   if (!loader) return;
   loader.classList.add('done');
   loader.setAttribute('aria-hidden', 'true');
-  setTimeout(() => { loader.style.display = 'none'; }, reduceMotion.matches ? 0 : 1200);
+  setTimeout(() => { loader.style.display = 'none'; }, reduceMotion.matches ? 0 : 800);
 }
 
-if (reduceMotion.matches) {
-  if (loaderBar) loaderBar.style.width = '100%';
+if (loaderBar) loaderBar.style.width = '100%';
+if (reduceMotion.matches || !document.fonts) {
   finishLoader();
 } else {
-  let progress = 0;
-  // Avanza la barra de carga a saltos aleatorios hasta 100% y luego cierra el loader.
-  const loaderInterval = setInterval(() => {
-    progress += Math.random() * 12 + 3;
-    if (progress >= 100) {
-      progress = 100;
-      clearInterval(loaderInterval);
-      setTimeout(finishLoader, 300);
-    }
-    if (loaderBar) loaderBar.style.width = progress + '%';
-  }, 80);
+  // Se retira cuando las fuentes están listas; nunca espera más de 800 ms.
+  Promise.race([document.fonts.ready, new Promise(done => setTimeout(done, 800))]).then(finishLoader);
 }
 
 // ===== Custom Cursor =====

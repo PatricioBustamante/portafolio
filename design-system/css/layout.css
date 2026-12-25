@@ -117,6 +117,7 @@ section {
   }
   .nav-links a::after { display: none; }
   .nav-links a.is-active { color: var(--color-accent); }
+  .nav-links a.is-active .nav-num { color: var(--color-accent); }   /* menú sobre fondo oscuro */
   .nav-links a .nav-num {
     display: inline-block;
     font-family: var(--font-mono);
@@ -242,7 +243,6 @@ section {
   .pj-info-grid { grid-template-columns: repeat(2, 1fr); }
   .pj-metrics-grid {
     grid-template-columns: 1fr 1fr;
-    padding: 0 var(--container-px-mobile) var(--section-py-mobile);
   }
 }
 

@@ -5,16 +5,25 @@
    Se resuelven con PB_I18N.localize en los
    componentes / project-detail.js.
 
-   No traducibles: num, preview, coverImage,
+   No traducibles: preview, coverImage,
    recentProject, visibleProject, company, initial,
    year, embeds.
+
+   El número de cada caso sale de su posición en este
+   objeto, igual en la lista y en el detalle.
+
+   images (opcional) = [{ src, alt: { es, en } }]
    ============================================ */
 
 window.PROJECTS = {
 
   'nesto-betterfly': {
-    num: '02', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/nesto-betterfly/cover-nesto.png',
+    coverAlt: {
+      es: 'Cuatro pantallas móviles del anticipo: aviso de descuentos transparentes, ingreso de contraseña, monto disponible para retirar y solicitud ingresada con éxito.',
+      en: 'Four mobile screens of the salary advance: transparent deductions notice, password entry, amount available to withdraw and request submitted successfully.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Betterfly', initial: 'Bt',
     year: '2022',
@@ -112,8 +121,12 @@ window.PROJECTS = {
   },
 
   'caja-los-andes': {
-    num: '04', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/dsl-cla/cover-dls.png',
+    coverAlt: {
+      es: 'Documentación del botón primario del sistema de diseño, con las variantes azul y alerta y sus opciones de icono.',
+      en: 'Design system documentation for the primary button, with its blue and alert variants and icon options.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Caja Los Andes', initial: 'CA',
     year: '2023',
@@ -211,8 +224,12 @@ window.PROJECTS = {
   },
 
   'monte-de-piedad': {
-    num: '03', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/wp-nmp/cover-nmp.png',
+    coverAlt: {
+      es: 'Cuatro pantallas móviles de Nacional Monte de Piedad: pagos pendientes, recibos de pago, pago con tarjeta y promociones.',
+      en: 'Four Nacional Monte de Piedad mobile screens: pending payments, payment receipts, card payment and promotions.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Nacional Monte de Piedad', initial: 'NM',
     year: '2021',
@@ -310,8 +327,12 @@ window.PROJECTS = {
   },
 
   'betterfly-onboarding': {
-    num: '01', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/betterfly-onboarding/cover-betterfly.png',
+    coverAlt: {
+      es: 'Cinco pantallas móviles del enrolamiento en Betterfly: bienvenida, seguro de vida, número de identificación, beneficios incluidos y cierre del registro.',
+      en: 'Five mobile screens of Betterfly enrollment: welcome, life insurance, ID number, included benefits and end of sign-up.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Betterfly', initial: 'Bt',
     year: '2021',

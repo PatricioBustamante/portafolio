@@ -43,7 +43,7 @@ Orden de `<link>` en cada HTML:
 | **Moléculas** | `.nav-logo`, `.nav-links`, `.nav-status`, `.nav-toggle`, `.section-header`, `.marquee-track`, `.project` (fila), `.stat`, `.skills-strip`, `.timeline-item`, `.contact-block`, `.contact-email-link`, `.scroll-cue`, `.hero-meta-right` |
 | **Organismos** | `.loader`, `.nav`, `.marquee`, `.hero`, `.page-hero`, `.projects-section`, `.about`, `.contact`, `footer` |
 | **Templates** | `section` base + breakpoints en `layout.css` |
-| **Páginas** | `index.html`, `pages/work.html`, `pages/about.html` |
+| **Páginas** | `index.html`, `pages/work.html`, `pages/about.html`, `pages/proyecto.html` (plantilla de los casos) |
 
 > El header y el footer también son componentes transversales reales: se inyectan vía Web Components (`<site-header>`, `<site-footer>`) definidos en `js/components/`. Una sola fuente de verdad para todo el sitio.
 
@@ -76,7 +76,7 @@ La grilla aplica al **espaciado**. Estas categorías viven fuera de ella por raz
 
 - **Tipografía** — escala modular propia (10–180px). Sigue ritmo tipográfico, no espacial.
 - **Bordes y outlines** — hairlines de 1px / 2px.
-- **Touch targets** — 44×44px (`.nav-toggle`, `.nav-logo` móvil) por **WCAG 2.5.5 AAA**. La accesibilidad manda sobre la grilla.
+- **Touch targets** — 44px de alto (`.nav-toggle`, `.nav-logo` móvil; `.lang-opt` y `.breadcrumb-list a` con un `::after` invisible) por **WCAG 2.5.5 AAA**. La accesibilidad manda sobre la grilla.
 - **Geometría de iconos** — las barras del hamburguesa (14/17/20/22px) y posiciones internas son medidas de dibujo.
 - **Radios** — `--radius-*` son curvaturas, no espaciado.
 - **Micro-animaciones** — desplazamientos sutiles de 2px en hover.
@@ -92,7 +92,10 @@ La grilla aplica al **espaciado**. Estas categorías viven fuera de ella por raz
 | `--color-bg` / `--color-bg-inverted` | Superficies clara / oscura |
 | `--color-ink` / `--color-ink-soft` / `--color-ink-mute` | Texto sobre claro (contraste AA verificado) |
 | `--color-ink-on-dark*` | Texto sobre oscuro (contraste AA verificado) |
-| `--color-accent` (#fa3e33) | Marca / acento |
+| `--color-accent` (#fa3e33) | Marca / acento: líneas, puntos, fondos. No usar en texto pequeño sobre claro |
+| `--color-accent-text` (#c8281e) | Texto rojo pequeño sobre claro y hover de Button Primary |
+| `--color-accent-warm` (#f87a38) | Acento cálido sobre fondo oscuro |
+| `--color-accent-warm-text` (#e25911) | Extremo de `--gradient-brand` en los casos. Solo títulos grandes sobre claro |
 | `--gradient-brand` / `--gradient-brand-warm` | Degradados de marca |
 
 Contrastes verificados para WCAG AA (4.5:1 texto normal). Ver notas en `tokens.css`.
@@ -102,7 +105,7 @@ Contrastes verificados para WCAG AA (4.5:1 texto normal). Ver notas en `tokens.c
 - **Display:** Fraunces (serif) — títulos.
 - **Sans:** Geist — UI / cuerpo.
 - **Mono:** Geist Mono — etiquetas, datos, eyebrows.
-- Tamaños fijos `--text-2xs`…`--text-3xl` + fluidos `--display-xs`…`--display-xl` (clamp).
+- Tamaños fijos `--text-2xs` (11px; 12px en los casos)…`--text-3xl` + fluidos `--display-xs`…`--display-xl` (clamp).
 
 ### Motion
 

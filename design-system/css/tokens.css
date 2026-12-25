@@ -36,7 +36,7 @@
      Contrast on --color-bg (#f4f1ec):
        ink       — 16.3:1 (AAA)
        ink-soft  —  7.8:1 (AAA)
-       ink-mute  —  4.98:1 (AA normal)  ← bumped from #8a8a85 (3.1:1, failed)
+       ink-mute  —  4.8:1 (AA normal; #666662 en los casos, 5.1:1)
      Contrast on --color-bg-inverted (#1a1a18):
        on-dark         — 16.3:1 (AAA)
        on-dark-soft    —  7.6:1 (AAA)
@@ -59,7 +59,10 @@
 
   /* ===== Color · Brand & state ===== */
   --color-accent: #fa3e33;
+  /* Texto sobre fondo claro: el accent de marca no llega a AA en letra pequeña */
+  --color-accent-text: #c8281e;       /* 4.9:1 sobre --color-bg · texto pequeño */
   --color-accent-warm: #f87a38;
+  --color-accent-warm-text: #e25911;  /* 3.3:1 sobre --color-bg · solo títulos grandes */
   --color-accent-gold: #fdb85b;
   --color-success: #4ade80;
 
@@ -105,7 +108,7 @@
   --font-mono: 'Geist Mono', monospace;
 
   /* ===== Typography · Fixed sizes (base = 1.125rem / 18px) ===== */
-  --text-2xs: 0.703rem;   /* ~11px */
+  --text-2xs: 0.703rem;   /* ~11px · 12px en los casos */
   --text-xs: 0.773rem;    /* ~12px */
   --text-sm: 0.844rem;    /* ~13.5px */
   --text-md: 0.984rem;    /* ~16px */
@@ -187,4 +190,13 @@
   --z-nav: 100;
   --z-cursor: 9999;
   --z-loader: 10000;
+}
+
+/* ===== Páginas de caso =====
+   Ajustes de legibilidad que solo aplican al detalle de proyecto
+   (data-slug lo escribe scripts/build-seo.mjs). */
+:root[data-slug] {
+  --color-ink-mute: #666662;
+  --text-2xs: 0.75rem;   /* 12px */
+  --gradient-brand: linear-gradient(135deg, var(--color-accent), var(--color-accent-warm-text));
 }

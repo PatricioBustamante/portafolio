@@ -15,8 +15,8 @@
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
 
 <link rel="stylesheet" href="../design-system/css/tokens.css">
 <link rel="stylesheet" href="../design-system/css/base.css">
@@ -93,8 +93,8 @@
 
   <!-- ② PORTADA ──────────────────────────────── -->
   <section class="project-cover-section reveal">
-    <div class="project-cover" id="pj-cover" aria-hidden="true">
-      <span class="project-cover-title" data-pj="title-cover"></span>
+    <div class="project-cover" id="pj-cover">
+      <span class="project-cover-title" aria-hidden="true" data-pj="title-cover"></span>
     </div>
   </section>
 
@@ -150,7 +150,30 @@
     <div class="pj-metrics-grid reveal-stagger" data-pj="metrics"></div>
   </section>
 
-  <!-- ⑧ SIGUIENTE PROYECTO ────────────────────── -->
+  <!-- ⑧ CONTACTO ──────────────────────────────── -->
+  <section class="contact contact--case" id="contact" aria-labelledby="contact-title">
+    <p class="contact-label reveal" data-i18n="pj.contactLabel">05 — Hablemos</p>
+    <h2 class="contact-headline reveal" id="contact-title" data-i18n-html="contact.headlineSaw">
+      ¿Te gustó lo que<br><em>viste</em>? Hablemos.
+    </h2>
+    <a href="mailto:pbustamanteinzunza@gmail.com" class="contact-email-link reveal magnetic" aria-label="Enviar email a pbustamanteinzunza@gmail.com" data-i18n-attr="aria-label:contact.emailAria">
+      pbustamanteinzunza@gmail.com
+      <span class="contact-arrow" aria-hidden="true">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" focusable="false">
+          <path d="M3 13L13 3M13 3H5M13 3V11"/>
+        </svg>
+      </span>
+    </a>
+    <div class="hero-actions reveal">
+      <a href="https://linkedin.com/in/patrbustamante" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre en nueva ventana)" data-i18n-attr="aria-label:home.linkedinAria">LinkedIn</a>
+      <a href="https://drive.google.com/drive/folders/1GgpW7-X2UfmII-WAoxY3obS5fUp88HIr?usp=drive_link" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="common.downloadCv">Descargar CV</span>
+        <span class="sr-only" data-i18n="common.newWindow">(abre en nueva ventana)</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ⑨ SIGUIENTE PROYECTO ────────────────────── -->
   <a class="project-next" data-pj="next" href="work.html">
     <span class="project-next-label" data-i18n="pj.nextLabel">Siguiente proyecto</span>
     <span class="project-next-title" data-pj="next-title">Volver a proyectos</span>
