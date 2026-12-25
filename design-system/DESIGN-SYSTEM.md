@@ -40,7 +40,7 @@ Orden de `<link>` en cada HTML:
 | Nivel | Ejemplos |
 |-------|----------|
 | **Átomos** | `.status-dot`, `.marquee-dot`, `.cursor-dot`, `.skill-pill`, `.project-tag`, `.section-label`, `.project-arrow`, `.contact-arrow`, `.nav-logo-mark`, `.cursor-toggle` |
-| **Moléculas** | `.nav-logo`, `.nav-links`, `.nav-status`, `.nav-toggle`, `.section-header`, `.marquee-track`, `.project` (fila), `.project-preview`, `.stat`, `.skills-strip`, `.timeline-item`, `.contact-block`, `.contact-email-link`, `.scroll-cue`, `.hero-meta-right` |
+| **Moléculas** | `.nav-logo`, `.nav-links`, `.nav-status`, `.nav-toggle`, `.section-header`, `.marquee-track`, `.project` (fila), `.stat`, `.skills-strip`, `.timeline-item`, `.contact-block`, `.contact-email-link`, `.scroll-cue`, `.hero-meta-right` |
 | **Organismos** | `.loader`, `.nav`, `.marquee`, `.hero`, `.page-hero`, `.projects-section`, `.about`, `.contact`, `footer` |
 | **Templates** | `section` base + breakpoints en `layout.css` |
 | **Páginas** | `index.html`, `pages/work.html`, `pages/about.html` |
