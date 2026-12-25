@@ -53,7 +53,7 @@ window.PB_DICT = {
     'contact.services': 'Servicios',
     'contact.servicesContent': 'Diseño de Producto<br>Sistemas de Diseño<br>Consultoría UX',
     'contact.currently': 'Actualmente',
-    'contact.currentlyLead': 'Aceptando proyectos<br>para Q3 — Q4 2026<br>',
+    'contact.currentlyLead': 'Aceptando proyectos<br>para Q1 2027<br>',
 
     /* ── Home ── */
     'meta.homeTitle': 'Patricio Bustamante — Diseñador de Producto',
@@ -63,7 +63,7 @@ window.PB_DICT = {
     'home.heroIntro': 'Soy <strong>Patricio Bustamante</strong>, product designer enfocado en crear experiencias digitales con propósito. Trabajo en la intersección de estrategia, investigación y craft visual.',
     'home.linkedinAria': 'LinkedIn (abre en nueva ventana)',
     'home.scroll': 'Desliza',
-    'home.heroMeta': '<span>Disponibilidad</span>Aceptando proyectos<br>Q3 / Q4 2026',
+    'home.heroMeta': '<span>Disponibilidad</span>Aceptando proyectos<br>Q1 2027',
     'home.workLabel': '01 — Proyectos seleccionados',
     'home.workTitle': 'Proyectos<br><em>recientes</em>',
     'home.viewAll': 'Ver todos los proyectos',
@@ -248,7 +248,7 @@ window.PB_DICT = {
     'contact.services': 'Services',
     'contact.servicesContent': 'Product Design<br>Design Systems<br>UX Consulting',
     'contact.currently': 'Currently',
-    'contact.currentlyLead': 'Accepting projects<br>for Q3 — Q4 2026<br>',
+    'contact.currentlyLead': 'Accepting projects<br>for Q1 2027<br>',
 
     /* ── Home ── */
     'meta.homeTitle': 'Patricio Bustamante — Product Designer',
@@ -258,7 +258,7 @@ window.PB_DICT = {
     'home.heroIntro': 'I’m <strong>Patricio Bustamante</strong>, a product designer focused on building purposeful digital experiences. I work at the intersection of strategy, research and visual craft.',
     'home.linkedinAria': 'LinkedIn (opens in a new window)',
     'home.scroll': 'Scroll',
-    'home.heroMeta': '<span>Availability</span>Accepting projects<br>Q3 / Q4 2026',
+    'home.heroMeta': '<span>Availability</span>Accepting projects<br>Q1 2027',
     'home.workLabel': '01 — Selected work',
     'home.workTitle': 'Recent<br><em>work</em>',
     'home.viewAll': 'View all projects',
