@@ -129,7 +129,7 @@ window.PROJECTS = {
     },
     recentProject: true, visibleProject: true,
     company: 'Caja Los Andes', initial: 'CA',
-    year: '2023',
+    year: '2025',
     title: {
       es: 'Design System Library',
       en: 'Design System Library'

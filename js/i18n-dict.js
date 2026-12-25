@@ -106,7 +106,7 @@ window.PB_DICT = {
     /* ── Work page ── */
     'meta.workTitle': 'Proyectos — Patricio Bustamante',
     'meta.workDesc': 'Selección de proyectos recientes de diseño de producto, UX/UI y sistemas de diseño por Patricio Bustamante.',
-    'work.heroMeta': '<span>Período</span>2021 — 2023<br>4 proyectos destacados',
+    'work.heroMeta': '<span>Período</span>2021 — 2025<br>4 proyectos destacados',
     'work.listTitle': 'Lista de proyectos',
 
     /* ── About page ── */
@@ -301,7 +301,7 @@ window.PB_DICT = {
     /* ── Work page ── */
     'meta.workTitle': 'Work — Patricio Bustamante',
     'meta.workDesc': 'A selection of recent product design, UX/UI and design systems work by Patricio Bustamante.',
-    'work.heroMeta': '<span>Period</span>2021 — 2023<br>4 featured projects',
+    'work.heroMeta': '<span>Period</span>2021 — 2025<br>4 featured projects',
     'work.listTitle': 'Project list',
 
     /* ── About page ── */
