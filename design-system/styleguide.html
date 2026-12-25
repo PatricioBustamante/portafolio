@@ -2,14 +2,14 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="../assets/isotipo-personal.svg">
 <title>Styleguide — Design System · Patricio Bustamante</title>
 <meta name="robots" content="noindex">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <!-- Design System · Atomic Design -->
 <link rel="stylesheet" href="css/tokens.css">
@@ -33,7 +33,7 @@
     font-size: var(--text-sm);
     text-transform: uppercase;
     letter-spacing: var(--tracking-widest);
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     margin-bottom: var(--space-2);
   }
   .sg-title {
@@ -138,7 +138,7 @@
     gap: var(--space-1);
     font-family: var(--font-mono);
     font-size: var(--text-sm);
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     margin-bottom: var(--space-6);
   }
 </style>
@@ -160,14 +160,19 @@
   <section class="sg-section">
     <h2 class="sg-section-title">Tokens · Color</h2>
     <div class="sg-grid">
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#f4f1ec"></div><div class="sg-swatch-meta"><strong>bg</strong><span>#f4f1ec</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#1a1a18"></div><div class="sg-swatch-meta"><strong>bg-inverted / ink</strong><span>#1a1a18</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#4a4a47"></div><div class="sg-swatch-meta"><strong>ink-soft</strong><span>#4a4a47</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#6a6a66"></div><div class="sg-swatch-meta"><strong>ink-mute</strong><span>#6a6a66 · AA</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#fa3e33"></div><div class="sg-swatch-meta"><strong>accent</strong><span>#fa3e33</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#f87a38"></div><div class="sg-swatch-meta"><strong>accent-warm</strong><span>#f87a38</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:#fdb85b"></div><div class="sg-swatch-meta"><strong>accent-gold</strong><span>#fdb85b</span></div></div>
-      <div class="sg-swatch"><div class="sg-swatch-color" style="background:linear-gradient(135deg,#fa3e33,#f87a38)"></div><div class="sg-swatch-meta"><strong>gradient-brand</strong><span>135°</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-bg)"></div><div class="sg-swatch-meta"><strong>bg</strong><span>#f4f1ec</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-bg-deep)"></div><div class="sg-swatch-meta"><strong>bg-deep</strong><span>#ebe7e0</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-bg-inverted)"></div><div class="sg-swatch-meta"><strong>bg-inverted / ink</strong><span>#1a1a18</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-ink-soft)"></div><div class="sg-swatch-meta"><strong>ink-soft</strong><span>#4a4a47</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-ink-mute)"></div><div class="sg-swatch-meta"><strong>ink-mute</strong><span>#6a6a66 · AA</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-accent)"></div><div class="sg-swatch-meta"><strong>accent</strong><span>#fa3e33 · marca, no texto pequeño</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-accent-text)"></div><div class="sg-swatch-meta"><strong>accent-text</strong><span>#c8281e · texto rojo, AA</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-accent-warm)"></div><div class="sg-swatch-meta"><strong>accent-warm</strong><span>#f87a38 · sobre fondo oscuro</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-accent-warm-text)"></div><div class="sg-swatch-meta"><strong>accent-warm-text</strong><span>#e25911 · solo títulos grandes</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-accent-gold)"></div><div class="sg-swatch-meta"><strong>accent-gold</strong><span>#fdb85b</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--color-success)"></div><div class="sg-swatch-meta"><strong>success</strong><span>#4ade80</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--gradient-brand)"></div><div class="sg-swatch-meta"><strong>gradient-brand</strong><span>títulos sobre fondo claro</span></div></div>
+      <div class="sg-swatch"><div class="sg-swatch-color" style="background:var(--gradient-brand-warm)"></div><div class="sg-swatch-meta"><strong>gradient-brand-warm</strong><span>títulos sobre fondo oscuro</span></div></div>
     </div>
   </section>
 
@@ -207,6 +212,13 @@
       <button type="button" class="cursor-toggle"><span aria-hidden="true">Toggle</span> <span class="cursor-toggle-state">Activado</span></button>
       <span class="section-label">01 — Label</span>
     </div>
+    <div class="sg-row" style="margin-top:var(--space-3)">
+      <button type="button" class="btn">Button <svg class="btn-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" focusable="false" aria-hidden="true"><path d="M3 13L13 3M13 3H5M13 3V11"/></svg></button>
+      <button type="button" class="btn btn--primary">Primary</button>
+      <button type="button" class="btn btn--secondary">Secondary</button>
+      <span class="contact-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" focusable="false" aria-hidden="true"><path d="M3 13L13 3M13 3H5M13 3V11"/></svg></span>
+      <img src="../assets/isotipo-personal.svg" alt="Isotipo" class="nav-logo-mark" width="32" height="34">
+    </div>
     <div class="sg-panel dark" style="margin-top:var(--space-3)">
       <span class="skill-pill">Skill pill</span>
       <span class="skill-pill">Figma</span>
@@ -226,7 +238,7 @@
 
     <p class="sg-type-meta">project (fila — hover para ver interacción)</p>
     <div class="project-list" style="margin-bottom:var(--space-6)">
-      <a href="#sg-main" class="project" style="grid-template-columns:var(--space-8) 1.2fr 1fr var(--space-22) var(--space-7)">
+      <a href="#sg-main" class="project">
         <span class="project-num" aria-hidden="true">001</span>
         <span class="project-info">
           <span class="project-title">Orbita Finance</span>
@@ -261,10 +273,62 @@
     </div>
   </section>
 
+  <!-- MOLECULES · navegación, contacto y caso -->
+  <section class="sg-section">
+    <h2 class="sg-section-title">Moléculas · Navegación, contacto y caso</h2>
+
+    <p class="sg-type-meta">breadcrumb · lang-switch · nav-status (área táctil de 44px)</p>
+    <div class="sg-row" style="margin-bottom:var(--space-6)">
+      <ol class="breadcrumb-list">
+        <li><a href="#sg-main">Inicio</a></li>
+        <li><span class="breadcrumb-sep" aria-hidden="true">/</span><span class="breadcrumb-current">Proyectos</span></li>
+      </ol>
+      <div class="lang-switch" role="group" aria-label="Ejemplo de selector de idioma">
+        <button type="button" class="lang-opt is-active" aria-pressed="true"><span class="lang-opt-text">ES</span></button>
+        <button type="button" class="lang-opt" aria-pressed="false"><span class="lang-opt-text">EN</span></button>
+      </div>
+      <p class="nav-status" style="display:flex"><span class="status-dot" aria-hidden="true"></span>Disponible</p>
+    </div>
+
+    <p class="sg-type-meta">company-badge · contact-block</p>
+    <div class="sg-row" style="margin-bottom:var(--space-6);align-items:flex-start">
+      <div class="company-badge"><span class="company-logo-mark" aria-hidden="true">OF</span><span class="company-badge-name">Orbita Finance</span></div>
+      <div class="contact-block"><h3 class="contact-block-label">Social</h3><div class="contact-block-content"><a href="#sg-main">LinkedIn <span aria-hidden="true">&#8599;</span></a></div></div>
+    </div>
+
+    <p class="sg-type-meta">contact-email-link</p>
+    <p style="margin-bottom:var(--space-6)"><a href="mailto:hola@ejemplo.com" class="contact-email-link">hola@ejemplo.com <span class="contact-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" focusable="false" aria-hidden="true"><path d="M3 13L13 3M13 3H5M13 3V11"/></svg></span></a></p>
+
+    <p class="sg-type-meta">pj-info-grid · pj-block-index · analysis-list</p>
+    <div class="pj-info-grid" style="margin-bottom:var(--space-4)">
+      <div class="pj-info-item"><span class="pj-info-label">Rol</span><span class="pj-info-value">Product Designer</span></div>
+      <div class="pj-info-item"><span class="pj-info-label">Foco</span><span class="pj-info-value">Flujo de pago</span></div>
+      <div class="pj-info-item"><span class="pj-info-label">Plataforma</span><span class="pj-info-value">Web · Móvil</span></div>
+      <div class="pj-info-item"><span class="pj-info-label">Año</span><span class="pj-info-value">2026</span></div>
+    </div>
+    <div class="pj-block-index" style="position:static"><span class="pj-block-num">01</span><span class="pj-block-kicker">Contexto</span></div>
+    <ol class="analysis-list" style="margin-bottom:var(--space-6)">
+      <li><span><strong class="analysis-list-label">Riesgo</strong> — Ejemplo de punto del análisis.</span></li>
+      <li><span><strong class="analysis-list-label">Integración</strong> — Ejemplo de punto del análisis.</span></li>
+    </ol>
+
+    <p class="sg-type-meta">pj-metric-card (sobre fondo oscuro)</p>
+    <div class="sg-panel dark" style="display:block">
+      <div class="pj-metrics-grid">
+        <div class="pj-metric-card">
+          <div class="pj-metric-label">Tiempo de tarea</div>
+          <div class="pj-metric-value">−50%</div>
+          <div class="pj-metric-row"><span class="pj-metric-before"><span>Antes</span>10 min</span><span class="pj-metric-after"><span>Después</span>5 min</span></div>
+          <div class="pj-metric-change">−50%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ORGANISMS -->
   <section class="sg-section">
     <h2 class="sg-section-title">Organismos</h2>
-    <p class="sg-note">El header (<code>&lt;site-header&gt;</code>) y el footer (<code>&lt;site-footer&gt;</code>) son Web Components transversales. El hero, la cinta marquee, la sección about y contact son organismos completos — vélos en contexto en <a href="../index.html" style="color:var(--color-accent)">index.html</a>, <a href="../pages/work.html" style="color:var(--color-accent)">work</a> y <a href="../pages/about.html" style="color:var(--color-accent)">about</a>.</p>
+    <p class="sg-note">El header (<code>&lt;site-header&gt;</code>) y el footer (<code>&lt;site-footer&gt;</code>) son Web Components transversales. El hero, la cinta marquee, la sección about y contact son organismos completos — vélos en contexto en <a href="../index.html" style="color:var(--color-accent-text)">index.html</a>, <a href="../pages/work.html" style="color:var(--color-accent-text)">work</a> y <a href="../pages/about.html" style="color:var(--color-accent-text)">about</a>.</p>
   </section>
 
 </main>

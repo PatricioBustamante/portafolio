@@ -117,6 +117,7 @@ section {
   }
   .nav-links a::after { display: none; }
   .nav-links a.is-active { color: var(--color-accent); }
+  .nav-links a.is-active .nav-num { color: var(--color-accent); }   /* menú sobre fondo oscuro */
   .nav-links a .nav-num {
     display: inline-block;
     font-family: var(--font-mono);
@@ -181,7 +182,6 @@ section {
   .project-title { font-size: var(--text-2xl); }
   .project-subtitle { display: none; }
   .project-arrow { display: none; }
-  .project-preview { display: none; }
   .project:hover .project-title { transform: none; }
 
   /* About */
@@ -191,7 +191,6 @@ section {
     gap: var(--space-5);
   }
   .about-sidebar { position: static; }
-  .about-photo-placeholder { max-width: 200px; }   /* 25 × 8 */
   .stats-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-3);
@@ -239,25 +238,13 @@ section {
   /* Detalle de proyecto */
   .project-cover-section { padding: var(--space-4) var(--container-px-mobile) 0; }
   .project-cover { aspect-ratio: 4 / 3; }
-  .project-intro {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-    padding: var(--section-py-mobile) var(--container-px-mobile) var(--space-8);
-  }
-  .project-overview {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-    padding: 0 var(--container-px-mobile) var(--section-py-mobile);
-  }
   .project-outcome { padding: var(--section-py-mobile) var(--container-px-mobile); }
-  .outcome-grid { grid-template-columns: 1fr; gap: var(--space-4); }
   .project-next { padding: var(--space-8) var(--container-px-mobile); }
   .pj-info-grid { grid-template-columns: repeat(2, 1fr); }
-  .pj-two-col { grid-template-columns: 1fr; gap: var(--space-6); }
   .pj-metrics-grid {
     grid-template-columns: 1fr 1fr;
-    padding: 0 var(--container-px-mobile) var(--section-py-mobile);
   }
+  .pj-metrics-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* ----- ≤ 480px · móvil pequeño ----- */
@@ -270,7 +257,6 @@ section {
     grid-template-columns: 1fr;
     gap: var(--space-3);
   }
-  .project-meta-grid { grid-template-columns: 1fr; }
   .pj-info-grid { grid-template-columns: repeat(2, 1fr); }
   .pj-metrics-grid { grid-template-columns: 1fr; }
 }

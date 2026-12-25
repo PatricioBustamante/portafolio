@@ -34,12 +34,16 @@
     });
   };
 
+  // Número del caso: su posición entre los proyectos visibles, igual que en la lista.
+  const visibleSlugs = Object.keys(data).filter(s => data[s].visibleProject);
+  const num = String(visibleSlugs.indexOf(slug) + 1).padStart(2, '0');
+
   // Pinta todos los textos del proyecto en el idioma actual; se vuelve a ejecutar al cambiar de idioma.
   function render() {
     const title = L(p.title);
 
     // ── Texto plano ──────────────────────────────
-    set('num',        p.num);
+    set('num',        num);
     set('category',   L(p.category));
     set('title',      title);
     set('hero-title', L(p.heroTitle) || title);
@@ -105,6 +109,12 @@
       analysisEl.innerHTML = html;
     }
 
+    // ── Textos alternativos de portada y galería ──
+    document.querySelectorAll('[data-pj-alt]').forEach(img => {
+      const key = img.dataset.pjAlt;
+      img.alt = L(key === 'cover' ? p.coverAlt : p.images[key].alt) || title;
+    });
+
     // ── Company badge ────────────────────────────
     set('company',         p.company || '');
     set('company-initial', p.initial || (p.company ? p.company[0] : ''));
@@ -147,7 +157,7 @@
     if (p.coverImage) {
       const img = document.createElement('img');
       img.src = p.coverImage;
-      img.alt = L(p.title);
+      img.dataset.pjAlt = 'cover';
       img.loading = 'lazy';
       cover.prepend(img);
       cover.classList.add('has-img');
@@ -162,8 +172,8 @@
   if (imagesHost) {
     const items = [];
     if (Array.isArray(p.images) && p.images.length > 0) {
-      items.push(...p.images.map(src =>
-        `<div class="pj-image-item"><img src="${esc(src)}" alt="" loading="lazy"></div>`
+      items.push(...p.images.map((image, i) =>
+        `<div class="pj-image-item"><img src="${esc(image.src)}" data-pj-alt="${i}" loading="lazy"></div>`
       ));
     }
     if (Array.isArray(p.embeds) && p.embeds.length > 0) {

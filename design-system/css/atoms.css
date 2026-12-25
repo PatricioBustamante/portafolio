@@ -218,8 +218,8 @@
     color var(--duration-base) ease;
 }
 .cursor-toggle:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 .cursor-toggle-state {
   font-weight: var(--weight-medium);

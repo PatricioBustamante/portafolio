@@ -5,16 +5,25 @@
    Se resuelven con PB_I18N.localize en los
    componentes / project-detail.js.
 
-   No traducibles: num, preview, coverImage,
+   No traducibles: preview, coverImage,
    recentProject, visibleProject, company, initial,
    year, embeds.
+
+   El número de cada caso sale de su posición en este
+   objeto, igual en la lista y en el detalle.
+
+   images (opcional) = [{ src, alt: { es, en } }]
    ============================================ */
 
 window.PROJECTS = {
 
   'nesto-betterfly': {
-    num: '02', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/nesto-betterfly/cover-nesto.png',
+    coverAlt: {
+      es: 'Cuatro pantallas móviles del anticipo: aviso de descuentos transparentes, ingreso de contraseña, monto disponible para retirar y solicitud ingresada con éxito.',
+      en: 'Four mobile screens of the salary advance: transparent deductions notice, password entry, amount available to withdraw and request submitted successfully.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Betterfly', initial: 'Bt',
     year: '2022',
@@ -48,13 +57,13 @@ window.PROJECTS = {
       en: ['Fintech', 'Backoffice', 'Product Design']
     },
     summary: {
-      es: 'Diseño de Nesto, producto interno de Betterfly que permite a colaboradores gestionar anticipos salariales. Incluye las reglas del servicio, el flujo de solicitud del trabajador y el backoffice para que el empleador gestione transferencias e historial.',
-      en: 'Design of Nesto, an internal Betterfly product that lets employees manage salary advances. It covers the service rules, the employee request flow and the backoffice where employers handle transfers and history.'
+      es: 'Diseño de Nesto, producto adquirido por Betterfly que permite a colaboradores gestionar anticipos salariales. Incluye las reglas del servicio, el flujo de solicitud del trabajador y el backoffice para que el empleador gestione transferencias e historial.',
+      en: 'Design of Nesto, a product acquired by Betterfly that lets employees manage salary advances. It covers the service rules, the employee request flow and the backoffice where employers handle transfers and history.'
     },
 
     context: {
-      es: 'Nesto es un producto interno de Betterfly que facilita a los empleados la posibilidad de gestionar anticipos salariales para sus usuarios. Estos anticipos serán posteriormente cargados a los empleadores. De esta manera, el servicio permite a los usuarios acceder a estos recursos en caso de emergencias o necesidades imprevistas.',
-      en: 'Nesto is an internal Betterfly product that lets employees manage salary advances. Those advances are later charged back to the employer. In this way, the service gives users access to funds in case of emergencies or unexpected needs.'
+      es: 'Nesto es un producto adquirido por Betterfly que facilita a los empleados la posibilidad de gestionar anticipos salariales para sus usuarios. Estos anticipos serán posteriormente cargados a los empleadores. De esta manera, el servicio permite a los usuarios acceder a estos recursos en caso de emergencias o necesidades imprevistas.',
+      en: 'Nesto is a product acquired by Betterfly that lets employees manage salary advances. Those advances are later charged back to the employer. In this way, the service gives users access to funds in case of emergencies or unexpected needs.'
     },
 
     challenge: {
@@ -112,11 +121,15 @@ window.PROJECTS = {
   },
 
   'caja-los-andes': {
-    num: '04', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/dsl-cla/cover-dls.png',
+    coverAlt: {
+      es: 'Documentación del botón primario del sistema de diseño, con las variantes azul y alerta y sus opciones de icono.',
+      en: 'Design system documentation for the primary button, with its blue and alert variants and icon options.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Caja Los Andes', initial: 'CA',
-    year: '2023',
+    year: '2025',
     title: {
       es: 'Design System Library',
       en: 'Design System Library'
@@ -131,8 +144,8 @@ window.PROJECTS = {
     },
     client: 'Caja Los Andes',
     role: {
-      es: 'Product Designer',
-      en: 'Product Designer'
+      es: 'Senior UI Designer / Design System Specialist',
+      en: 'Senior UI Designer / Design System Specialist'
     },
     focus: {
       es: 'Sistema de Diseño · Componentes',
@@ -211,11 +224,15 @@ window.PROJECTS = {
   },
 
   'monte-de-piedad': {
-    num: '03', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/wp-nmp/cover-nmp.png',
+    coverAlt: {
+      es: 'Cuatro pantallas móviles de Nacional Monte de Piedad: pagos pendientes, recibos de pago, pago con tarjeta y promociones.',
+      en: 'Four Nacional Monte de Piedad mobile screens: pending payments, payment receipts, card payment and promotions.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Nacional Monte de Piedad', initial: 'NM',
-    year: '2021',
+    year: '2022 — 2024',
     title: {
       es: 'Sitio Web Privado',
       en: 'Private Web Platform'
@@ -310,8 +327,12 @@ window.PROJECTS = {
   },
 
   'betterfly-onboarding': {
-    num: '01', preview: 4,
+    preview: 4,
     coverImage: '../assets/projects/betterfly-onboarding/cover-betterfly.png',
+    coverAlt: {
+      es: 'Cinco pantallas móviles del enrolamiento en Betterfly: bienvenida, seguro de vida, número de identificación, beneficios incluidos y cierre del registro.',
+      en: 'Five mobile screens of Betterfly enrollment: welcome, life insurance, ID number, included benefits and end of sign-up.'
+    },
     recentProject: true, visibleProject: true,
     company: 'Betterfly', initial: 'Bt',
     year: '2021',
@@ -345,8 +366,8 @@ window.PROJECTS = {
       en: ['Insurtech', 'Mobile', 'UX Research']
     },
     summary: {
-      es: 'Optimización del flujo de enrolamiento en Betterfly, reduciendo el abandono de 65% a 10% y el tiempo de completado de 12 a 5 minutos mediante simplificación del proceso y mejora en la comunicación del producto.',
-      en: 'Optimization of Betterfly’s enrollment flow, cutting drop-off from 65% to 10% and completion time from 12 to 5 minutes by simplifying the process and improving how the product is communicated.'
+      es: 'Optimización del flujo de enrolamiento en Betterfly, aumentando la finalización de 35% a 78% y reduciendo el tiempo de completado de 12 a 5 minutos mediante simplificación del proceso y mejora en la comunicación del producto.',
+      en: 'Optimization of Betterfly’s enrollment flow, raising completion from 35% to 78% and cutting completion time from 12 to 5 minutes by simplifying the process and improving how the product is communicated.'
     },
 
     context: {
@@ -382,14 +403,7 @@ window.PROJECTS = {
         value: '+43pp',
         before: '35%',
         after:  '78%',
-        change: '+43%'
-      },
-      {
-        label: { es: 'Abandono del flujo', en: 'Flow drop-off' },
-        value: '−55pp',
-        before: '65%',
-        after:  '10%',
-        change: '−85%'
+        change: '+43pp'
       },
       {
         label: { es: 'Tiempo de enrolamiento', en: 'Enrollment time' },
@@ -403,7 +417,7 @@ window.PROJECTS = {
         value: '+40pp',
         before: '45%',
         after:  '85%',
-        change: '+40%'
+        change: '+40pp'
       }
     ]
   },

@@ -48,7 +48,7 @@
 }
 .nav-links a:hover::after,
 .nav-links a.is-active::after { width: 100%; }
-.nav-links a.is-active .nav-num { opacity: 1; color: var(--color-accent); }
+.nav-links a.is-active .nav-num { opacity: 1; color: var(--color-accent-text); }
 .nav-links a .nav-num {
   font-size: var(--text-2xs);
   opacity: 0.5;
@@ -91,11 +91,18 @@
   padding: var(--space-h) var(--space-1);
   min-height: 24px;                    /* WCAG 2.5.8 · área táctil mínima */
   line-height: 1;
+  position: relative;
   cursor: pointer;
   transition:
     background var(--duration-base) ease,
     color var(--duration-base) ease,
     box-shadow var(--duration-base) ease;
+}
+/* Área táctil de 44px sin cambiar el tamaño visible */
+.lang-opt::after {
+  content: '';
+  position: absolute;
+  inset: -10px 0;
 }
 .lang-opt .lang-flag {
   width: 18px;
@@ -191,11 +198,18 @@ body.menu-open .nav-toggle .nav-toggle-bar:nth-child(3) { transform: translate(-
   align-items: center;
   gap: var(--space-1);
 }
+/* Área táctil de 44px sin cambiar el tamaño visible */
+.breadcrumb-list a::after {
+  content: '';
+  position: absolute;
+  inset: -14px calc(var(--space-h) * -1);
+}
 .breadcrumb-list a {
+  position: relative;
   color: var(--color-ink-mute);
   transition: color var(--duration-base) ease;
 }
-.breadcrumb-list a:hover { color: var(--color-accent); }
+.breadcrumb-list a:hover { color: var(--color-accent-text); }
 .breadcrumb-sep {
   color: var(--color-ink-mute);
   opacity: 0.5;
@@ -241,7 +255,7 @@ body.menu-open .nav-toggle .nav-toggle-bar:nth-child(3) { transform: translate(-
   transition: animation-play-state 0.3s ease;
 }
 .marquee:hover .marquee-track { animation-play-state: paused; }
-.marquee:hover .marquee-item { color: var(--color-accent); transition: color 0.4s ease; }
+.marquee:hover .marquee-item { color: var(--color-accent-text); transition: color 0.4s ease; }
 .marquee-item {
   font-family: var(--font-display);
   font-style: italic;
@@ -317,7 +331,7 @@ project-card > .project { border-bottom: none; }
     font-size 0.5s var(--ease-out-expo);
 }
 .project:hover .project-num {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   transform: translateX(calc(var(--space-1) * -1)) scale(1.15);
 }
 .project-info {
@@ -362,8 +376,8 @@ project-card > .project { border-bottom: none; }
 }
 .project:hover .company-badge { transform: translateX(var(--space-3)); }
 .project:hover .company-logo-mark {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 .project:hover .company-badge-name { color: var(--color-ink-soft); }
 
@@ -377,8 +391,8 @@ project-card > .project { border-bottom: none; }
 .company-badge--hero .company-logo-mark {
   width: calc(var(--space-5) - var(--space-h));  /* 36px */
   height: calc(var(--space-5) - var(--space-h));
-  font-size: 11px;
-  border-radius: var(--radius-base);
+  font-size: var(--text-2xs);
+  border-radius: var(--radius-md);
 }
 .company-badge--hero .company-badge-name {
   font-size: var(--text-xs);
@@ -414,8 +428,8 @@ project-card > .project { border-bottom: none; }
   gap: var(--space-h);
 }
 .project:hover .project-tag {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 .project:hover .project-tag:nth-child(1) { transition-delay: 0s; transform: translateY(-2px); }
 .project:hover .project-tag:nth-child(2) { transition-delay: 0.04s; transform: translateY(-2px); }
@@ -548,8 +562,8 @@ project-card > .project { border-bottom: none; }
   transition: border-color var(--duration-base) ease;
 }
 .contact-block-content a:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 
 /* ===== Contact email · enlace grande + flecha ===== */
